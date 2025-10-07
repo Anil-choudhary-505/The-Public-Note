@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.Term-Condition {
+  display: flex;
+  flex-direction: column;
+  max-width: 1000px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.Term-Condition h2{
+  text-align: left;
+}
+
+.Term-Condition p {
+  margin-top: 10px;
+}
+
+ul {
+  margin-left: 30px;
+}
+
+h1 {
+  margin-top: 50px;
+}
+
+h2 {
+  margin-top: 90px;
+}
+
+h5 {
+  margin-top: 10px;
+}
+
+footer {
+  margin-top: 100px;
+}
